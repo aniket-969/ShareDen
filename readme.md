@@ -2,6 +2,8 @@
 
 A modern platform for managing shared living — split expenses, assign chores, and stay connected with your roommates.
 
+---
+
 ## 📸 Screenshots
 
 ### 🏠 Landing Page
@@ -23,28 +25,34 @@ Simple and transparent pricing structure.
 
 ![Pricing](./ss/pricing.png)
 
+---
 
-### 💰 Dashboard
+### 📊 Dashboard
+Overview of your rooms and profile.
 
 ![Dashboard](./ss/dashboard.png)
 
+---
 
-### 💰 Room
-Chat + Calendar + Polls
+### 🏡 Room
+Chat + Calendar + Polls in one place.
 
 ![Room](./ss/room.png)
 
+---
 
-### 💰 Expense
+### 💸 Expenses
 Split and settle expenses quickly.
 
 ![Expense](./ss/expense.png)
+
+<br/>
+
 ![Settle](./ss/settleAtOnce.png)
 
+---
 
-### 💰 Task
-Smart Task management, create recurring and one time tasks. Easily switch task with other members.
+### ✅ Tasks
+Smart task management — create recurring and one-time tasks, and easily swap with members.
 
 ![Task](./ss/task.png)
-
-
