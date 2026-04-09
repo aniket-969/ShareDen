@@ -7,18 +7,18 @@ A modern platform for managing shared living — split expenses, assign chores, 
 ### 🏠 Landing Page
 Clean and modern UI designed for shared living.
 
-![Landing Page](./screenshots/hero.png)
+![Landing Page](./ss/hero.png)
 
 ---
 
 ### ⚡ Features
 All essential tools for managing roommates in one place.
 
-![Features](./screenshots/features.png)
+![Features](./ss/features.png)
 
 ---
 
 ### 💰 Pricing
 Simple and transparent pricing structure.
 
-![Pricing](./screenshots/pricing.png)
+![Pricing](./ss/pricing.png)
