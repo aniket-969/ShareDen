@@ -30,29 +30,29 @@ Simple and transparent pricing structure.
 ### 📊 Dashboard
 Overview of your rooms and profile.
 
-![Dashboard](./ss/dashboard.png)
+![Dashboard](./ss/dashboard_v2.png)
 
 ---
 
 ### 🏡 Room
 Chat + Calendar + Polls in one place.
 
-![Room](./ss/room.png)
+![Room](./ss/room_v2.png)
 
 ---
 
 ### 💸 Expenses
 Split and settle expenses quickly.
 
-![Expense](./ss/expense.png)
+![Expense](./ss/expense_v2.png)
 
 <br/>
 
-![Settle](./ss/settleAtOnce.png)
+![Settle](./ss/settleAtOnce_v2.png)
 
 ---
 
 ### ✅ Tasks
 Smart task management — create recurring and one-time tasks, and easily swap with members.
 
-![Task](./ss/task.png)
+![Task](./ss/task_v2.png)
