@@ -56,3 +56,7 @@ Split and settle expenses quickly.
 Smart task management — create recurring and one-time tasks, and easily swap with members.
 
 ![Task](./ss/task_v2.png)
+
+<br/>
+
+![Swap Tasks Turn](./ss/pendingRequests.png)
