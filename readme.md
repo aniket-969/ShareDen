@@ -1,6 +1,6 @@
 # ShareDen
 
-A modern platform for managing shared living — split expenses, assign chores, and stay connected with your roommates.
+A platform for managing shared living — split expenses, assign chores, and stay connected with your roommates.
 
 ---
 
