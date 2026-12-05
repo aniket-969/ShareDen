@@ -8,7 +8,7 @@ A platform for managing shared living — split expenses, assign chores, and sta
 
 High-level architecture of the AI agent powering ShareDen.
 
-![AI Agent Architecture](./AIagentArchitecture.png)
+![AI Agent Architecture](./AIAgentArchitecture.png)
 
 ---
 
