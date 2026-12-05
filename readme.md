@@ -4,6 +4,14 @@ A platform for managing shared living — split expenses, assign chores, and sta
 
 ---
 
+## 🏗️ AI Agent(Grihani) Architecture
+
+High-level architecture of the AI agent powering ShareDen.
+
+![AI Agent Architecture](./AIagentArchitecture.png)
+
+---
+
 ## 📸 Screenshots
 
 ### 📊 Dashboard
